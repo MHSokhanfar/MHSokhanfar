@@ -1,7 +1,8 @@
 <div align="center">
 
-# Mohammad Hossein Sokhanfar
-### VP of Cyber Security & Infrastructure · Enterprise Security Architecture · SOC/CSIRT Leadership
+<img src="assets/banner.svg" alt="Mohammad Hossein Sokhanfar — VP of Cyber Security & Infrastructure" width="100%" />
+
+<br/><br/>
 
 <p>
   <img src="https://img.shields.io/badge/GRC-ISO_27001_%7C_NIST-1E293B?style=flat-square" alt="GRC ISO 27001 and NIST" />
@@ -42,6 +43,7 @@ Cybersecurity and infrastructure leader combining **enterprise security architec
 | :--- | :--- | :--- |
 | **[SoVaEye](https://github.com/MHSokhanfar/SoVaEye)** | Self-hosted enterprise defensive security assessment, infrastructure posture auditing, RBAC, compliance tracking, tamper-evident audit logs, SARIF/PDF reporting, and Splunk CIM integration | `Node.js` · `TypeScript` · `React` · `SQLite WAL` |
 | **[SoTI](https://github.com/MHSokhanfar/SoTI)** | Full-stack threat intelligence enrichment & IOC triage platform combining a modular Python CLI with a React + Express SOC web workbench (VirusTotal, AbuseIPDB, AlienVault OTX, custom feeds, demo mode) | `Python` · `TypeScript` · `React` · `Express` |
+| **[soc-defense-kit](https://github.com/MHSokhanfar/soc-defense-kit)** | Sanitized detection engineering library (Sigma, Splunk SPL, Suricata) and ISO/IEC 27001:2022 + NIST CSF 2.0 SOC readiness checklists with CI validation | `Sigma` · `Splunk SPL` · `Suricata` · `GRC` |
 
 ---
 
