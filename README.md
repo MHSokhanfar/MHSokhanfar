@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/MHSokhanfar/MHSokhanfar/main/assets/banner-v2.svg?sanitize=true" alt="Mohammad Hossein Sokhanfar — VP of Cyber Security & Infrastructure" width="100%" />
+<img src="https://raw.githubusercontent.com/MHSokhanfar/MHSokhanfar/main/assets/banner-v3.svg?sanitize=true" alt="Mohammad Hossein Sokhanfar — VP of Cyber Security & Infrastructure" width="100%" />
 
 <br/><br/>
 
@@ -8,6 +8,7 @@
   <img src="https://img.shields.io/badge/GRC-ISO_27001_%7C_NIST-1E293B?style=flat-square" alt="GRC ISO 27001 and NIST" />
   <img src="https://img.shields.io/badge/Certified-CCIE-0284C7?style=flat-square" alt="CCIE Certified" />
   <img src="https://img.shields.io/badge/Certified-GIAC-0284C7?style=flat-square" alt="GIAC Certified" />
+  <img src="https://img.shields.io/badge/Certified-OSCP-0284C7?style=flat-square" alt="OSCP Certified" />
 </p>
 
 <p>
