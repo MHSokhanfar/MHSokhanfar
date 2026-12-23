@@ -10,10 +10,10 @@
 </p>
 
 <p>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">
+  <a href="https://www.linkedin.com/in/sokhanfar">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square" alt="LinkedIn" />
   </a>
-  <a href="mailto:YOUR-EMAIL@DOMAIN.COM">
+  <a href="mailto:mhusokhanfar@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-0F172A?style=flat-square" alt="Email" />
   </a>
   <a href="https://github.com/MHSokhanfar?tab=repositories">
