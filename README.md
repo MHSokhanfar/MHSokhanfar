@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Mohammad Hossein Sokhanfar — VP of Cyber Security & Infrastructure" width="100%" />
+<img src="https://raw.githubusercontent.com/MHSokhanfar/MHSokhanfar/main/assets/banner-v2.svg?sanitize=true" alt="Mohammad Hossein Sokhanfar — VP of Cyber Security & Infrastructure" width="100%" />
 
 <br/><br/>
 
